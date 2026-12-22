@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LiveSplit.ProgressComponent/LiveSplit.ProgressComponent.csproj" Id="2fd072fa-9db3-4108-9e75-e466ece2f8cc">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>

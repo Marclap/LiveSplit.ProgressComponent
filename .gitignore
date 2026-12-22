@@ -1,0 +1,17 @@
+## Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+## Compilación
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+## Archivos de usuario
+*.sdf
+ipch/

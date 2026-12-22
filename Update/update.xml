@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Updates>
+  <PluginUpdate>
+    <PluginName>LiveSplit.ProgressComponent</PluginName>
+    <Version>1.0.0</Version>
+    <DownloadURL>https://github.com/Marclap/LiveSplit.ProgressComponent/releases/download/v1.0.0/LiveSplit.ProgressComponent.dll</DownloadURL>
+    <ReleaseNotes>Initial release. Shows run completion percentage based on custom split weights.</ReleaseNotes>
+  </PluginUpdate>
+</Updates>
